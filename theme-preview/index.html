@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>CPluto AI theme preview</title>
+<style>
+*{box-sizing:border-box;margin:0}
+body{height:100dvh;display:flex;flex-direction:column;font:500 14px/1.4 system-ui,sans-serif;color:#1c1f24;background:#e9ebee}
+form{display:flex;flex-wrap:wrap;gap:10px 28px;padding:10px 16px;background:#fff;border-bottom:1px solid #cfd4da}
+fieldset{border:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+legend{float:left;margin-right:6px;font-weight:700}
+label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 13px;border:1px solid #b9c0c8;border-radius:8px;cursor:pointer}
+label:has(:checked){border-color:#1c1f24;box-shadow:inset 0 0 0 1px #1c1f24}
+label:has(:focus-visible){outline:3px solid #1d4ed8;outline-offset:2px}
+input{position:absolute;opacity:0}
+i{width:14px;height:14px;border-radius:50%;margin-right:-11px;border:1px solid #9aa3ad}i:last-of-type{margin-right:0}
+iframe{flex:1;width:100%;border:0;background:#fff;margin:0 auto}
+</style></head><body>
+<form id="f">
+<fieldset><legend>Colours</legend>
+<label><input type="radio" name="theme" value="current" checked><i style="background:#0B1D33"></i><i style="background:#0E7C9E"></i>Current</label>
+<label><input type="radio" name="theme" value="blue"><i style="background:#0F172A"></i><i style="background:#2563EB"></i><i style="background:#C2410C"></i>1 Blue + orange</label>
+<label><input type="radio" name="theme" value="violet"><i style="background:#1E1B4B"></i><i style="background:#7C3AED"></i><i style="background:#22D3EE"></i>2 Violet + cyan</label>
+<label><input type="radio" name="theme" value="gold"><i style="background:#14264F"></i><i style="background:#1E3A8A"></i><i style="background:#FBBF24"></i>3 Navy + gold</label>
+<label><input type="radio" name="theme" value="emerald"><i style="background:#06281F"></i><i style="background:#047857"></i><i style="background:#34D399"></i>4 Emerald</label>
+<label><input type="radio" name="theme" value="sky"><i style="background:#DBEFFB"></i><i style="background:#0369A1"></i><i style="background:#0F172A"></i>5 Light sky + navy</label>
+<label><input type="radio" name="theme" value="lavender"><i style="background:#ECE4FD"></i><i style="background:#7C3AED"></i><i style="background:#BE185D"></i>6 Light lavender + pink</label>
+<label><input type="radio" name="theme" value="cream"><i style="background:#F6ECD5"></i><i style="background:#0F766E"></i><i style="background:#B8400E"></i>7 Light cream + teal</label>
+</fieldset>
+<fieldset><legend>Look</legend>
+<label><input type="radio" name="look" value="base" checked>A Current layout</label>
+<label><input type="radio" name="look" value="soft">B Soft depth</label>
+<label><input type="radio" name="look" value="glow">C Glass + glow</label>
+</fieldset>
+<fieldset><legend>Width</legend>
+<label><input type="radio" name="w" value="100%" checked>Desktop</label>
+<label><input type="radio" name="w" value="390px">Phone</label>
+</fieldset></form>
+<iframe id="v" title="Site preview" src="site.html"></iframe>
+<script>
+const f=document.getElementById('f'),v=document.getElementById('v');
+f.addEventListener('change',e=>{
+  const d=new FormData(f);
+  v.style.maxWidth=d.get('w');
+  if(e.target.name==='w')return;
+  let y=0;try{y=v.contentWindow.scrollY}catch{}   // keeps scroll position when served over http
+  v.onload=()=>{try{v.contentWindow.scrollTo({top:y,behavior:'instant'})}catch{}};
+  v.src=`site.html?theme=${d.get('theme')}&look=${d.get('look')}`;
+});
+</script></body></html>

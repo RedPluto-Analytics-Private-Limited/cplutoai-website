@@ -56,6 +56,11 @@ const FORM_ENDPOINT = "https://formsubmit.co/ajax/info@cplutoai.com";
 - **Industry tabs:** each tab is a `<button class="tab">` plus a matching
   `<div class="ind-panel" id="tab-KEY">` block in `index.html`. Copy an existing
   block to add an industry; keep the `data-tab` / `id` keys in sync.
+- **Icons:** Lucide icons, stored as an inline SVG sprite at the top of `<body>`.
+  Use one with `<svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>`.
+  To add an icon, copy its paths from lucide.dev into a new `<symbol>`.
+- **Hero dashboard mockup:** the `.dash` block in `index.html`. Figures are
+  illustrative sample data; keep the "Sample data" label.
 - **Hero ticker items:** `tickerItems` array in `js/main.js`.
 - **Phone / email:** search `8668654995` and `info@cplutoai.com` in `index.html`.
 

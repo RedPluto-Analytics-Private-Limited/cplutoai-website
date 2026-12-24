@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPluto AI – Automated Call QA & Conversation Intelligence Platform | BFSI, EV, BPO, Recruitment</title>
+<meta name="description" content="CPluto AI audits 100% of your calls automatically — compliance reports, agent scorecards & missed revenue flagged. Built for BFSI, EV/Automotive, BPO, Recruitment, Real Estate, EdTech & Healthcare teams in India.">
+<meta name="author" content="CPluto AI">
+<meta property="og:title" content="CPluto AI – AI-Powered Call Quality Assurance & Conversation Intelligence">
+<meta property="og:description" content="CPluto AI audits 100% of your calls automatically — compliance reports, agent scorecards & missed revenue flagged.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.cplutoai.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@cplutoai">
+<link rel="icon" type="image/svg+xml" href="../assets/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.10/build/css/intlTelInput.css">
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.10/build/js/intlTelInput.min.js"></script>
+<meta name="robots" content="noindex">
+<script>
+const q=new URLSearchParams(location.search),d=document.documentElement;
+d.dataset.theme=q.get('theme')||'current';d.dataset.look=q.get('look')||'base';
+if(['sky','lavender','cream'].includes(d.dataset.theme))d.dataset.tone='light';
+</script>
+<link rel="stylesheet" href="themes.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- Icons: Lucide (lucide.dev), ISC License. Use: <svg class="ico" aria-hidden="true"><use href="#i-NAME"/></svg> -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /><path d="M4 12h16" /><path d="M4 19h16" /></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+  <symbol id="i-flask-conical" viewBox="0 0 24 24"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></symbol>
+  <symbol id="i-banknote-arrow-down" viewBox="0 0 24 24"><path d="M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5" /><path d="m16 19 3 3 3-3" /><path d="M18 12h.01" /><path d="M19 16v6" /><path d="M6 12h.01" /><circle cx="12" cy="12" r="2" /></symbol>
+  <symbol id="i-frown" viewBox="0 0 24 24"><path d="M15 10V9" /><path d="M9 10V9" /><path d="M9 16a5 5 0 0 1 6 0" /><circle cx="12" cy="12" r="10" /></symbol>
+  <symbol id="i-trending-down" viewBox="0 0 24 24"><path d="M16 17h6v-6" /><path d="m22 17-8.5-8.5-5 5L2 7" /></symbol>
+  <symbol id="i-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3" /><path d="M6 6v11" /><path d="M10 3v18" /><path d="M14 8v7" /><path d="M18 5v13" /><path d="M22 10v3" /></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5" /><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4" /><path d="M17.707 6.294A3 3 0 1 0 12 5a3 3 0 1 0-5.707 1.294" /><path d="M17.996 5.125a4 4 0 0 1 2.526 5.77" /><path d="M18 18a4 4 0 0 0 2-7.465" /><path d="M19.967 17.482a4 4 0 1 1-7.967.517 4 4 0 1 1-7.967-.517" /><path d="M6 18a4 4 0 0 1-2-7.465" /><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" /></symbol>
+  <symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /><path d="m9 14 2 2 4-4" /></symbol>
+  <symbol id="i-chart-column" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16" /><path d="M18 17V9" /><path d="M13 17V5" /><path d="M8 17v-3" /></symbol>
+  <symbol id="i-settings-2" viewBox="0 0 24 24"><path d="M14 17H5" /><path d="M19 7h-9" /><circle cx="17" cy="17" r="3" /><circle cx="7" cy="7" r="3" /></symbol>
+  <symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5" /><path d="M9 18h6" /><path d="M10 22h4" /></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></symbol>
+  <symbol id="i-trending-up" viewBox="0 0 24 24"><path d="M16 7h6v6" /><path d="m22 7-8.5 8.5-5-5L2 17" /></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /><circle cx="7" cy="17" r="2" /><path d="M9 17h6" /><circle cx="17" cy="17" r="2" /></symbol>
+  <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" /></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><path d="M16 3.128a4 4 0 0 1 0 7.744" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><circle cx="9" cy="7" r="4" /></symbol>
+  <symbol id="i-building-2" viewBox="0 0 24 24"><path d="M10 12h4" /><path d="M10 8h4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2" /><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16" /></symbol>
+  <symbol id="i-graduation-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" /><path d="M22 10v6" /><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol>
+  <symbol id="i-hospital" viewBox="0 0 24 24"><path d="M12 7v4" /><path d="M14 21v-3a2 2 0 0 0-4 0v3" /><path d="M14 9h-4" /><path d="M18 11h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2h2" /><path d="M18 21V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16" /></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /><rect width="20" height="14" x="2" y="6" rx="2" /></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></symbol>
+  <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2" /><path d="M12 18h.01" /></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><path d="M12 8V4H8" /><rect width="16" height="12" x="4" y="8" rx="2" /><path d="M2 14h2" /><path d="M20 14h2" /><path d="M15 13v2" /><path d="M9 13v2" /></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol>
+  <symbol id="i-arrow-left-right" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4" /><path d="M4 7h16" /><path d="m16 21 4-4-4-4" /><path d="M20 17H4" /></symbol>
+  <symbol id="i-indian-rupee" viewBox="0 0 24 24"><path d="m14 20-8-8h4c5.333 0 5.333-8 0-8" /><path d="M6 4h12" /><path d="M6 8h12" /></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><path d="M15 10V9" /><path d="M16.472 15a6 6 0 0 1-8.943 0" /><path d="M9 10V9" /><circle cx="12" cy="12" r="10" /></symbol>
+  <symbol id="i-phone-outgoing" viewBox="0 0 24 24"><path d="m16 8 6-6" /><path d="M22 8V2h-6" /><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+  <symbol id="i-message-square-quote" viewBox="0 0 24 24"><path d="M14 14a2 2 0 0 0 2-2V8h-2" /><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" /><path d="M8 14a2 2 0 0 0 2-2V8H8" /></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol>
+  <symbol id="i-file-sliders" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M8 12h8" /><path d="M10 11v2" /><path d="M8 17h8" /><path d="M14 16v2" /></symbol>
+</svg>
+
+<!-- ================= NAV ================= -->
+<nav class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top"><img src="../assets/logo.svg" alt=""> CPluto AI</a>
+    <div class="nav-links">
+      <a href="#how">How It Works</a>
+      <a href="#industries">Industries</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#contact">Talk to Us</a>
+      <button class="btn btn-primary" data-open-modal>Book Demo</button>
+    </div>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mMenu" data-burger><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+  <div class="m-menu" id="mMenu">
+    <a href="#how">How It Works</a>
+    <a href="#industries">Industries</a>
+    <a href="#impact">Impact</a>
+    <a href="#contact">Contact Us</a>
+    <button class="btn btn-primary" data-open-modal>Book a Demo</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<main id="main" tabindex="-1">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="wave" id="wave" aria-hidden="true"></div>
+      <span class="eyebrow" style="color:var(--teal)">Agentic AI Platform</span>
+      <h1>Audit Every Call. <em>Catch Every Risk, Missed Sale &amp; Coaching Moment.</em></h1>
+      <p class="hero-sub">CPluto AI checks <strong>100% of your calls</strong> automatically and delivers compliance reports, agent scorecards &amp; missed revenue alerts in minutes.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" data-open-modal data-intent="demo"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg> Book a Free Demo</button>
+        <button class="btn btn-ghost" data-open-modal data-intent="poc"><svg class="ico" aria-hidden="true"><use href="#i-flask-conical"/></svg> POC — 500 Calls</button>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">Startup India Registered</span>
+        <span class="badge">AI-Native Platform</span>
+        <span class="badge">15+ Languages</span>
+        <span class="badge">No-Code Setup</span>
+      </div>
+    </div>
+    <!-- Product mockup: illustrative sample data only -->
+    <div class="dash" role="img" aria-label="Illustrative CPluto AI dashboard with sample data: calls audited, average QA score, weekly score trend, and calls flagged for compliance, revenue and coaching.">
+      <div class="dash-top"><span class="dash-title">Call QA Overview</span><span class="dash-sample">Sample data</span></div>
+      <div class="dash-kpis">
+        <div><small>Calls audited</small><b>1,248</b></div>
+        <div><small>Avg. QA score</small><b>82</b></div>
+        <div><small>Calls flagged</small><b>37</b></div>
+      </div>
+      <div class="dash-chart">
+        <small>QA score, last 7 days</small>
+        <svg viewBox="0 0 410 112">
+          <g class="dash-grid"><path d="M4 21.6H406M4 52.8H406M4 84H406"/></g>
+          <polygon class="dash-area" points="16,84 16,63.2 77,52.8 138,58.0 199,37.2 260,42.4 321,26.8 382,21.6 382,84"/>
+          <polyline class="dash-line" pathLength="1" points="16,63.2 77,52.8 138,58.0 199,37.2 260,42.4 321,26.8 382,21.6"/>
+          <circle class="dash-ping" cx="382" cy="21.6" r="5"/>
+          <circle class="dash-dot" cx="382" cy="21.6" r="5"/>
+          <text class="dash-val" x="382" y="11.600000000000001" text-anchor="middle">86</text>
+          <text x="16" y="108" text-anchor="middle">Mon</text><text x="77" y="108" text-anchor="middle">Tue</text><text x="138" y="108" text-anchor="middle">Wed</text><text x="199" y="108" text-anchor="middle">Thu</text><text x="260" y="108" text-anchor="middle">Fri</text><text x="321" y="108" text-anchor="middle">Sat</text><text x="382" y="108" text-anchor="middle">Sun</text>
+        </svg>
+      </div>
+      <ul class="dash-flags">
+        <li><span class="dash-ic"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></span><div><b>Risk disclosure missed</b><small>Compliance · at 02:14</small></div><span class="dash-tag risk">High risk</span></li>
+        <li><span class="dash-ic"><svg class="ico" aria-hidden="true"><use href="#i-trending-up"/></svg></span><div><b>Upgrade interest not followed up</b><small>Revenue · at 05:41</small></div><span class="dash-tag opp">Opportunity</span></li>
+        <li><span class="dash-ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span><div><b>Objection handled off-script</b><small>Coaching · at 03:27</small></div><span class="dash-tag coach">Coach</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap">
+    <aside class="hero-panel" aria-label="Key outcomes">
+      <h2>Key Outcomes</h2>
+      <div class="stat-row">
+        <div class="stat"><div class="num"><span data-count="100">100</span><span>%</span></div><div class="lbl">Call Coverage — vs. &lt;5% with manual QA</div></div>
+        <div class="stat"><div class="num"><span data-count="60">60</span><span>%</span></div><div class="lbl">Lower QA &amp; Audit Cost</div></div>
+        <div class="stat"><div class="num"><span data-count="30">30</span><span>%</span></div><div class="lbl">Better Customer Satisfaction (CSAT)</div></div>
+        <div class="stat"><div class="num"><span data-count="40">40</span><span>%</span></div><div class="lbl">Faster Agent Skill Growth</div></div>
+      </div>
+      <div class="ticker-row">
+        <div class="ticker" id="ticker"></div>
+        <button class="ticker-btn" id="tickerBtn" type="button">Pause</button>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<!-- ================= PROBLEM ================= -->
+<section class="sec" id="problem">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">The Problem</span>
+      <h2>Your QA Team Hears &lt;5% of Calls. The Other 95% Is a Blind Spot.</h2>
+      <p>Traditional call centres are managing thousands of calls with almost zero visibility. The consequences are compounding.</p>
+    </div>
+    <div class="spot reveal" id="spot">
+      <div class="spot-col">
+        <h3>Manual QA</h3>
+        <div class="dots" data-lit="4" aria-hidden="true"></div>
+        <p>Fewer than 5 of every 100 calls heard</p>
+      </div>
+      <div class="spot-col ai">
+        <h3>CPluto AI</h3>
+        <div class="dots" data-lit="100" aria-hidden="true"></div>
+        <p>All 100 of 100 calls audited</p>
+      </div>
+    </div>
+    <div class="grid-4">
+      <div class="p-card reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></div><h3>Compliance Breaches Happen in Real Time</h3><p>Regulatory violations occur on calls. You find out after the complaint, the penalty, or the regulator's notice — not when it happens.</p></div>
+      <div class="p-card reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-banknote-arrow-down"/></svg></div><h3>Revenue Leaks on Every Call</h3><p>Agents miss upsell cues, pitch the wrong product, or don't follow scripts. Every call that ends without a conversion is money permanently lost.</p></div>
+      <div class="p-card reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-frown"/></svg></div><h3>Customer Frustration Is Invisible</h3><p>Emotions like urgency, hesitation, and dissatisfaction are expressed on every call. Without AI, they go entirely undetected — until the customer churns.</p></div>
+      <div class="p-card reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-trending-down"/></svg></div><h3>Coaching Is Anecdotal, Not Data-Driven</h3><p>Without data on every call, performance reviews are subjective. Top performers aren't identified. Underperformers don't know what to fix.</p></div>
+    </div>
+    <div class="callout reveal">
+      <p>Businesses react <em>late</em> instead of acting early. <b>CPluto AI changes that.</b></p>
+      <a class="btn btn-primary" href="#how">See How It Works →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="sec band-tint" id="how">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>From Calls to Business Decision — In Minutes</h2>
+      <p>Calls become a compliance report, agent scorecard &amp; missed opportunity alert — with zero human listening involved.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><span class="n">1</span><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Call Ingested</h3><p>Phone, VoIP, dialer or CRM calls</p></div>
+      <div class="step reveal"><span class="n">2</span><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-audio-lines"/></svg></div><h3>Transcribed</h3><p>15+ languages, speaker-separated</p></div>
+      <div class="step reveal"><span class="n">3</span><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-brain"/></svg></div><h3>AI Analysed</h3><p>Intent, emotion, compliance flags</p></div>
+      <div class="step reveal"><span class="n">4</span><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clipboard-check"/></svg></div><h3>Validated</h3><p>SOP, scripts &amp; instructions cross-checked</p></div>
+      <div class="step reveal"><span class="n">5</span><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-chart-column"/></svg></div><h3>Insights Delivered</h3><p>Dashboards, alerts &amp; scorecards</p></div>
+    </div>
+    <div class="how-rows">
+      <div class="how-row reveal"><details open><summary><h3>Every call source, unified in one platform</h3></summary><p>CPluto AI ingests calls from any channel — telephony systems, VoIP platforms, CRM-integrated dialers, or directly uploaded audio files. No rip-and-replace of existing infrastructure required.</p></details><span class="how-tag">Plug-and-play integration</span></div>
+      <div class="how-row reveal"><details open><summary><h3>Multilingual transcription with speaker intelligence</h3></summary><p>Speech-to-text across 15+ Indian and international languages with speaker diarization — the system knows who said what, when. Hindi, English, Tamil, Marathi, Bengali and more.</p></details><span class="how-tag">15+ languages supported</span></div>
+      <div class="how-row reveal"><details open><summary><h3>LLM-powered intent, emotion &amp; compliance analysis</h3></summary><p>AI agents detect customer intent, emotional signals (fear, urgency, hesitation, confidence), knowledge gaps, compliance flags, and missed sales moments — from every sentence of every call.</p></details><span class="how-tag">Agentic AI — zero manual review</span></div>
+      <div class="how-row reveal"><details open><summary><h3>Instructions cross-checked against executed actions</h3></summary><p>For BFSI: trade instructions vs. executed trades. For EV &amp; auto dealerships: sales scripts vs. actual pitch. For BPO: agent scripts vs. actual responses. For Recruitment: JD requirements vs. screening conversation. Discrepancies flagged instantly.</p></details><span class="how-tag">Configurable per industry</span></div>
+      <div class="how-row reveal"><details open><summary><h3>Actionable intelligence, not just transcripts</h3></summary><p>CXO dashboards, compliance reports, agent scorecards, and personalised coaching recommendations — surfaced automatically. Leadership gets real-time visibility. Agents get specific, data-driven feedback.</p></details><span class="how-tag">Real-time CXO &amp; operations dashboards</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAPABILITIES ================= -->
+<section class="sec cap-band" id="capabilities">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Platform Capabilities</span>
+      <h2>Six AI Engines. One Platform.</h2>
+      <p>Each capability works independently or together — configurable to your industry, team, and compliance requirements.</p>
+    </div>
+    <div class="grid-3">
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-settings-2"/></svg></div><h3>Configurable QA Engine</h3><p>Define your own QA parameters, scoring criteria, and compliance checkpoints. No code. No vendor dependency. Built around your SOP and regulatory requirements.</p></div>
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-brain"/></svg></div><h3>Intent &amp; Emotion Analytics</h3><p>Detects customer feelings — fear, urgency, confidence, hesitation — and their requested action. Act before customers churn or escalate.</p></div>
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg></div><h3>Compliance &amp; SOP Checks</h3><p>Audits every call against your configured compliance checkpoints and SOPs — including key SEBI-aligned checks for broking workflows. Always audit-ready.</p></div>
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-lightbulb"/></svg></div><h3>Hidden Sales Opportunity Detection</h3><p>Uncovers hidden revenue signals buried in everyday calls — unconverted cross-sell, upsell and unmet customer demand, surfaced automatically.</p></div>
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></div><h3>Agent Scorecards &amp; AI Coaching</h3><p>AI-generated scorecards for every agent, every call. Personalised coaching recommendations without a QA team listening to calls.</p></div>
+      <div class="cap reveal"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-chart-column"/></svg></div><h3>Real-Time CXO Dashboards</h3><p>Leadership views on compliance risk, agent performance, client sentiment, and revenue pipeline. Real-time. No waiting for Monday morning reports.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDUSTRIES ================= -->
+<section class="sec" id="industries">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Industry Use Cases</span>
+      <h2>Built for Industries Where Every Call Matters</h2>
+      <p>The same platform — configured differently for each industry's compliance rules, language, and business outcomes.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Industries">
+      <button class="tab" role="tab" id="tabbtn-bfsi" aria-controls="tab-bfsi" aria-selected="true" tabindex="0" data-tab="bfsi"><svg class="ico" aria-hidden="true"><use href="#i-trending-up"/></svg> Stock Broking &amp; BFSI</button>
+      <button class="tab" role="tab" id="tabbtn-ev" aria-controls="tab-ev" aria-selected="false" tabindex="-1" data-tab="ev"><svg class="ico" aria-hidden="true"><use href="#i-car"/></svg> EV &amp; Automotive Sales</button>
+      <button class="tab" role="tab" id="tabbtn-bpo" aria-controls="tab-bpo" aria-selected="false" tabindex="-1" data-tab="bpo"><svg class="ico" aria-hidden="true"><use href="#i-headphones"/></svg> BPO &amp; Contact Centres</button>
+      <button class="tab" role="tab" id="tabbtn-hr" aria-controls="tab-hr" aria-selected="false" tabindex="-1" data-tab="hr"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg> HR &amp; Recruitment</button>
+      <button class="tab" role="tab" id="tabbtn-re" aria-controls="tab-re" aria-selected="false" tabindex="-1" data-tab="re"><svg class="ico" aria-hidden="true"><use href="#i-building-2"/></svg> Real Estate</button>
+      <button class="tab" role="tab" id="tabbtn-ed" aria-controls="tab-ed" aria-selected="false" tabindex="-1" data-tab="ed"><svg class="ico" aria-hidden="true"><use href="#i-graduation-cap"/></svg> EdTech &amp; Admissions</button>
+      <button class="tab" role="tab" id="tabbtn-hc" aria-controls="tab-hc" aria-selected="false" tabindex="-1" data-tab="hc"><svg class="ico" aria-hidden="true"><use href="#i-hospital"/></svg> Healthcare</button>
+    </div>
+
+    <!-- BFSI (incl. Insurance) -->
+    <div class="ind-panel active" id="tab-bfsi" role="tabpanel" aria-labelledby="tabbtn-bfsi" tabindex="0">
+      <div class="ind-note">Covers the full BFSI spectrum — stock broking, insurance, lending &amp; NBFC call operations.</div>
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Trade instructions on calls don't always match executed trades</li>
+          <li>Manual audits cover &lt;2% of broker-client calls</li>
+          <li>High risk of mis-selling on insurance &amp; investment products</li>
+          <li>Customer emotions (fear, urgency) invisible to teams</li>
+          <li>Missed upsell &amp; cross-sell opportunities on every call</li>
+          <li>Multi-language client calls make QA nearly impossible</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">60–80%</div><div class="l">Fewer Trade Disputes</div></div>
+          <div class="im"><div class="v">90%</div><div class="l">Error Loss Reduction</div></div>
+          <div class="im"><div class="v">40–60%</div><div class="l">Lower Audit Cost</div></div>
+          <div class="im"><div class="v">50–70%</div><div class="l">Fewer Mis-Selling Incidents</div></div>
+          <div class="im"><div class="v">15–25%</div><div class="l">Better Cross-Sell</div></div>
+          <div class="im"><div class="v">100%</div><div class="l">Call Coverage</div></div>
+        </div>
+      </div>
+      <div class="ind-feat"><h3>Key Features for Stock Broking</h3>
+        <div class="feat-grid">
+          <div class="feat feat-wide"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clipboard-check"/></svg></div><div><h4>AI-Powered Quality Assurance</h4><p>Audits every call on:</p>
+            <ul class="qa-list">
+              <li><b>Trade accuracy</b> Stock, quantity and price confirmed with the client</li>
+              <li><b>Compliance</b> OTP sharing, mis-selling and unapproved stock recommendations</li>
+              <li><b>Soft skills</b> Greeting, tone, listening and clarity</li>
+              <li><b>Call quality</b> Noise, silence and call drops</li>
+            </ul></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-arrow-left-right"/></svg></div><div><h4>Trade-vs-Call Matching</h4><p>Matches the quantity, price and time agreed on a call against the executed trade. Flags trades with no call and calls with no trade, with Excel downloads.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-audio-lines"/></svg></div><div><h4>Automatic Call Analysis</h4><p>Transcribes every call, identifies who said what, and pulls out the key details: orders, client requests and follow-ups. Filters out blank, ringing and noisy calls automatically.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-indian-rupee"/></svg></div><div><h4>Revenue Leakage in ₹</h4><p>Finds missed upsell, cross-sell, retention and new-product opportunities. Shows lost revenue and commission by agent and product.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div><div><h4>Agent Performance Profiles</h4><p>Agent rankings, week-over-week trends and team comparison, with a PDF scorecard to download or email.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-smile"/></svg></div><div><h4>Customer Perspective</h4><p>Shows customer sentiment and interaction quality separately from agent scores.</p></div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Compliance Risk · Revenue Pipeline · Agent Benchmarks · Sentiment Trends</div>
+    </div>
+
+    <!-- EV & Automotive -->
+    <div class="ind-panel" id="tab-ev" role="tabpanel" aria-labelledby="tabbtn-ev" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Dealership sales calls happen at scale with zero QA coverage</li>
+          <li>Missed test ride/drive, financing &amp; accessory opportunities on every call</li>
+          <li>Lead quality and buying intent never captured from conversations</li>
+          <li>Inconsistent pitch quality across dealerships &amp; regions</li>
+          <li>Customer objections and hesitation invisible to sales leadership</li>
+          <li>Multi-language customer calls make manual review impractical</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">100%</div><div class="l">Sales-Call Coverage</div></div>
+          <div class="im"><div class="v">15–25%</div><div class="l">Better Conversion on Leads</div></div>
+          <div class="im"><div class="v">1,000+</div><div class="l">Minutes/Day in Live Production</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Customer CSAT</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Sales-Team Ramp-Up</div></div>
+          <div class="im"><div class="v">40–60%</div><div class="l">Lower QA Cost</div></div>
+        </div>
+      </div>
+      <div class="ind-feat"><h3>Key Features for EV &amp; Automotive</h3>
+        <div class="feat-grid">
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-phone-outgoing"/></svg></div><div><h4>Missed Sales Recovery</h4><p>Finds calls with no booking pitch, no test ride/drive or no callback set. Ranks the customers worth calling back.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-chart-column"/></svg></div><div><h4>Sales Performance Dashboard</h4><p>Tracks QA score trends, booking and test ride/drive pitch rates, sales-step completion, fatal-call rates and top objections.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-message-square-quote"/></svg></div><div><h4>Customer Insight</h4><p>Shows objections, at-risk customers, sentiment by language and feedback in the customer’s own words.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-clipboard-check"/></svg></div><div><h4>QA Scorecard</h4><p>Scores calls in five groups and detects fatal errors, with AI reasoning for each parameter. Includes call playback, transcript and English translation.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-activity"/></svg></div><div><h4>Agent Pulse</h4><p>Shows each agent’s weekly progress, weakest area, focus for next week and team rank, with PDF export.</p></div></div>
+          <div class="feat"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-file-sliders"/></svg></div><div><h4>Your Scripts, Your QA Rules</h4><p>Upload sales scripts and knowledge-base files with version history. Edit QA parameters without code.</p></div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Lead Quality · Missed Opportunities · Dealership Benchmarks · Sentiment</div>
+    </div>
+
+    <!-- BPO -->
+    <div class="ind-panel" id="tab-bpo" role="tabpanel" aria-labelledby="tabbtn-bpo" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Manual QA covers &lt;5% of calls — 95% is untouched</li>
+          <li>Customers churn after bad service calls; root cause never captured</li>
+          <li>Support agents repeat errors — no feedback loop in place</li>
+          <li>Customer frustration (urgency, dissatisfaction) never detected</li>
+          <li>Compliance breaches discovered only after complaints</li>
+          <li>Team leaders rely on delayed, anecdotal performance reports</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">100%</div><div class="l">Call Coverage</div></div>
+          <div class="im"><div class="v">40–60%</div><div class="l">Lower QA Cost</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better CSAT</div></div>
+          <div class="im"><div class="v">25–35%</div><div class="l">Faster Handle Time</div></div>
+          <div class="im"><div class="v">15–25%</div><div class="l">Better Sales Conversion</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Agent Growth</div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> CSAT &amp; Sentiment · Compliance Risk · Agent Performance · Missed Revenue</div>
+    </div>
+
+    <!-- HR & Recruitment -->
+    <div class="ind-panel" id="tab-hr" role="tabpanel" aria-labelledby="tabbtn-hr" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Recruiters can't grasp 1,000+ tech stacks &amp; role requirements</li>
+          <li>Incomplete call notes lead to outdated candidate profiles in ATS</li>
+          <li>Candidate intent &amp; interest level never captured during screening</li>
+          <li>Inconsistent screening quality across recruiters &amp; teams</li>
+          <li>Leadership lacks visibility into recruiter &amp; funnel performance</li>
+          <li>Manual QA covers &lt;5% of recruiter–candidate calls</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">25–40%</div><div class="l">Faster Screening</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Candidate Quality</div></div>
+          <div class="im"><div class="v">30–50%</div><div class="l">Less Manual QA</div></div>
+          <div class="im"><div class="v">25–35%</div><div class="l">Fewer Follow-up Calls</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Candidate CSAT</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Recruiter Growth</div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Recruiter Performance · Candidate Quality · Drop-off Reasons · Funnel Conversion</div>
+    </div>
+
+    <!-- Real Estate -->
+    <div class="ind-panel" id="tab-re" role="tabpanel" aria-labelledby="tabbtn-re" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Thousands of portal leads called — with zero QA on any conversation</li>
+          <li>Buyer budget, location &amp; urgency cues missed on calls</li>
+          <li>Site-visit bookings lost to weak or delayed follow-ups</li>
+          <li>Inconsistent pitch quality across projects &amp; sales teams</li>
+          <li>No visibility into why leads drop off before site visits</li>
+          <li>Leadership relies on CRM notes that don't reflect real conversations</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">100%</div><div class="l">Sales-Call Coverage</div></div>
+          <div class="im"><div class="v">15–25%</div><div class="l">More Site Visits Booked</div></div>
+          <div class="im"><div class="v">10–20%</div><div class="l">Better Lead-to-Booking Conversion</div></div>
+          <div class="im"><div class="v">25–35%</div><div class="l">Fewer Lost Follow-Ups</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Buyer CSAT</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Agent Ramp-Up</div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Lead Quality · Site-Visit Funnel · Project Benchmarks · Drop-off Reasons</div>
+    </div>
+
+    <!-- EdTech & Admissions -->
+    <div class="ind-panel" id="tab-ed" role="tabpanel" aria-labelledby="tabbtn-ed" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Counsellors handle huge call volumes with almost zero QA</li>
+          <li>Student &amp; parent objections and intent never captured</li>
+          <li>Mis-commitments on fees, placements or outcomes create risk</li>
+          <li>Inconsistent counselling quality across teams &amp; campaigns</li>
+          <li>Follow-up prioritisation based on guesswork, not conversation data</li>
+          <li>Leadership blind on where the enrolment funnel actually leaks</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">100%</div><div class="l">Counselling-Call Coverage</div></div>
+          <div class="im"><div class="v">10–20%</div><div class="l">Higher Enrolment Conversion</div></div>
+          <div class="im"><div class="v">40–60%</div><div class="l">Fewer Mis-Commitment Escalations</div></div>
+          <div class="im"><div class="v">25–35%</div><div class="l">Fewer Missed Follow-Ups</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Student &amp; Parent CSAT</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Counsellor Ramp-Up</div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Enrolment Funnel · Counsellor Benchmarks · Objection Trends · Sentiment</div>
+    </div>
+
+    <!-- Healthcare -->
+    <div class="ind-panel" id="tab-hc" role="tabpanel" aria-labelledby="tabbtn-hc" tabindex="0">
+      <div class="ind-col ch"><h3>Current Challenges</h3>
+        <ul class="ch-list">
+          <li>Appointment &amp; enquiry calls handled at scale with no monitoring</li>
+          <li>No-shows driven by weak confirmation &amp; reminder follow-ups</li>
+          <li>Patient concerns and urgency signals not escalated in time</li>
+          <li>Front-desk &amp; call-centre quality varies across branches</li>
+          <li>Sensitive-information handling on calls goes unverified</li>
+          <li>Leadership lacks visibility into real patient experience</li>
+        </ul>
+      </div>
+      <div class="ind-col im"><h3>Business Impact</h3>
+        <div class="im-grid">
+          <div class="im"><div class="v">100%</div><div class="l">Call Coverage</div></div>
+          <div class="im"><div class="v">15–25%</div><div class="l">Fewer Appointment No-Shows</div></div>
+          <div class="im"><div class="v">20–30%</div><div class="l">Better Patient Satisfaction</div></div>
+          <div class="im"><div class="v">25–35%</div><div class="l">Faster Query Resolution</div></div>
+          <div class="im"><div class="v">40–60%</div><div class="l">Lower QA Effort</div></div>
+          <div class="im"><div class="v">30–40%</div><div class="l">Faster Staff Training</div></div>
+        </div>
+      </div>
+      <div class="cxo"><b>CXO VIEW:</b> Patient Experience · Appointment Funnel · Branch Benchmarks · Escalations</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OUTCOMES ================= -->
+<section class="sec band-tint" id="impact">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Measurable Outcomes</span>
+      <h2>The Numbers Speak for Themselves</h2>
+      <p>Outcomes across deployments in BFSI, EV/Automotive, BPO, and Recruitment operations.</p>
+    </div>
+    <div class="out-grid">
+      <div class="out reveal"><div class="v"><span data-count="100">100</span>%</div><div class="t">Call Coverage</div><div class="d">vs. &lt;5% with manual QA</div></div>
+      <div class="out reveal"><div class="v"><span data-count="60">60</span>%</div><div class="t">Lower QA &amp; Audit Cost</div><div class="d">up to 60% reduction</div></div>
+      <div class="out reveal"><div class="v"><span data-count="30">30</span>%</div><div class="t">Better CSAT</div><div class="d">customer satisfaction uplift</div></div>
+      <div class="out reveal"><div class="v"><span data-count="35">35</span>%</div><div class="t">Faster Handle Time</div><div class="d">operational efficiency gain</div></div>
+      <div class="out reveal"><div class="v"><span data-count="25">25</span>%</div><div class="t">Better Sales Conversion</div><div class="d">revenue uplift across verticals</div></div>
+      <div class="out reveal"><div class="v"><span data-count="40">40</span>%</div><div class="t">Faster Agent Growth</div><div class="d">performance improvement rate</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Get in Touch</span>
+      <h2>Ready to Eliminate Your Call Blind Spots?</h2>
+      <p>Tell us about your team and we'll show you exactly how CPluto AI works for your industry. No pressure — just a 30-minute walkthrough on your actual calls.</p>
+    </div>
+    <div class="c-grid">
+      <div>
+        <div class="c-opt"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><div><h3>Book a Demo</h3><p>30-minute live walkthrough on your industry's calls</p></div></div>
+        <div class="c-opt"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-flask-conical"/></svg></div><div><h3>POC</h3><p>We audit 500 of your actual calls — no commitment</p></div></div>
+        <div class="c-opt"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></div><div><h3>Custom Proposal</h3><p>Designed for your team size, industry &amp; compliance needs</p></div></div>
+        <div class="c-direct">
+          <h3>Or reach us directly</h3>
+          <a href="mailto:info@cplutoai.com"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> info@cplutoai.com</a>
+          <a href="tel:+918668654995"><svg class="ico" aria-hidden="true"><use href="#i-smartphone"/></svg> +91 8668654995</a>
+          <a href="tel:+919663229496"><svg class="ico" aria-hidden="true"><use href="#i-smartphone"/></svg> +91 9663229496</a>
+          <a href="https://www.cplutoai.com"><svg class="ico" aria-hidden="true"><use href="#i-globe"/></svg> www.cplutoai.com</a>
+        </div>
+      </div>
+
+      <!-- Send Us a Message — all fields start EMPTY (no default values) -->
+      <div class="form-card">
+        <div id="contactFormWrap">
+          <h3>Send Us a Message</h3>
+          <p>We typically respond within 2 business hours.</p>
+          <form id="contactForm" novalidate>
+            <div class="f-grid">
+              <div class="f-field"><label for="cf-fname">First Name <span>*</span></label><input id="cf-fname" name="first_name" type="text" placeholder="Your first name" autocomplete="given-name" required></div>
+              <div class="f-field"><label for="cf-lname">Last Name</label><input id="cf-lname" name="last_name" type="text" placeholder="Your last name" autocomplete="family-name"></div>
+              <div class="f-field"><label for="cf-email">Work Email <span>*</span></label><input id="cf-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
+              <div class="f-field"><label for="cf-phone">Phone Number</label><input id="cf-phone" name="phone" type="tel" placeholder="Phone number" autocomplete="tel-national" aria-describedby="cf-phone-err"><p class="f-msg" id="cf-phone-err" hidden>Please enter a valid phone number for the selected country.</p></div>
+              <div class="f-field"><label for="cf-company">Company <span>*</span></label><input id="cf-company" name="company" type="text" placeholder="Company name" autocomplete="organization" required></div>
+              <div class="f-field">
+                <label for="cf-team">Team Size</label>
+                <select id="cf-team" name="team_size">
+                  <option value="" selected>Select...</option>
+                  <option>1–10 agents</option>
+                  <option>11–50 agents</option>
+                  <option>51–200 agents</option>
+                  <option>200+ agents</option>
+                </select>
+              </div>
+              <div class="f-field">
+                <label for="cf-industry">Industry <span>*</span></label>
+                <select id="cf-industry" name="industry" required>
+                  <option value="" selected>Select your industry...</option>
+                  <option>Stock Broking &amp; BFSI (incl. Insurance)</option>
+                  <option>EV &amp; Automotive Sales</option>
+                  <option>BPO &amp; Contact Centre</option>
+                  <option>HR &amp; Recruitment</option>
+                  <option>Real Estate</option>
+                  <option>EdTech &amp; Admissions</option>
+                  <option>Healthcare</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="f-field">
+                <label for="cf-intent">I'm interested in <span>*</span></label>
+                <select id="cf-intent" name="interested_in" required>
+                  <option value="" selected>Select...</option>
+                  <option>Book a Demo</option>
+                  <option>POC (500 calls)</option>
+                  <option>Custom Proposal / Pricing</option>
+                  <option>General Enquiry</option>
+                </select>
+              </div>
+              <div class="f-field full"><label for="cf-msg">Message</label><textarea id="cf-msg" name="message" placeholder="Anything specific you'd like us to know?"></textarea></div>
+            </div>
+            <div class="f-error" id="cfError" role="alert">Something went wrong sending your message. Please try again, or email us at info@cplutoai.com.</div>
+            <button class="btn btn-primary" type="submit" style="margin-top:18px;width:100%;justify-content:center">Send Message →</button>
+            <p class="form-note">We'll only use your details to respond to this enquiry.</p>
+          </form>
+        </div>
+        <div class="f-success" id="cfSuccess">
+          <div class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+          <h3 tabindex="-1">Message Sent!</h3>
+          <p>Thank you — we'll be in touch within 2 business hours. In the meantime, feel free to call us directly.</p>
+          <a class="btn btn-navy" href="tel:+918668654995">Call +91 8668654995</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-cols">
+      <div>
+        <a class="logo" href="#top"><img src="../assets/logo.svg" alt=""> CPluto AI</a>
+        <p class="f-tag">Automated call quality assurance &amp; conversation intelligence platform. Built for BFSI, EV/Automotive, BPO, Recruitment, Real Estate, EdTech &amp; Healthcare teams.</p>
+      </div>
+      <div>
+        <h2>Platform</h2>
+        <a href="#how">How It Works</a>
+        <a href="#industries">Industries</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+      <div>
+        <h2>Industries</h2>
+        <a href="#industries" data-goto-tab="bfsi">Stock Broking &amp; BFSI</a>
+        <a href="#industries" data-goto-tab="ev">EV &amp; Automotive Sales</a>
+        <a href="#industries" data-goto-tab="bpo">BPO &amp; Contact Centres</a>
+        <a href="#industries" data-goto-tab="hr">HR &amp; Recruitment</a>
+        <a href="#industries" data-goto-tab="re">Real Estate</a>
+        <a href="#industries" data-goto-tab="ed">EdTech &amp; Admissions</a>
+        <a href="#industries" data-goto-tab="hc">Healthcare</a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <a href="mailto:info@cplutoai.com">info@cplutoai.com</a>
+        <a href="tel:+918668654995">+91 8668654995</a>
+        <a href="tel:+919663229496">+91 9663229496</a>
+        <a href="https://www.cplutoai.com">www.cplutoai.com</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 CPluto AI. A product by RedPluto Analytics Pvt. Ltd. · Startup India Registered · Bengaluru, India</span>
+      <span class="f-motto">No manual listening. No guesswork. Only AI.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= DEMO MODAL (fields start EMPTY — no default values) ================= -->
+<dialog class="modal" id="demoModal" aria-labelledby="dmTitle">
+  <div class="modal-card">
+    <button class="modal-x" type="button" aria-label="Close" data-close-modal>×</button>
+    <div id="dmFormWrap">
+      <h3 id="dmTitle">Book a Demo</h3>
+      <p>We'll show you CPluto AI live on your industry's calls. No pressure — just 30 minutes.</p>
+      <div class="intent-chips" role="group" aria-label="What are you looking for?">
+        <button type="button" class="chip" data-chip="Book a Demo" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg> Book Demo</button>
+        <button type="button" class="chip" data-chip="POC (500 calls)" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-flask-conical"/></svg> POC</button>
+        <button type="button" class="chip" data-chip="Custom Proposal / Pricing" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg> Get Proposal</button>
+        <button type="button" class="chip" data-chip="General Enquiry" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> Enquiry</button>
+      </div>
+      <form id="demoForm" novalidate>
+        <input type="hidden" name="interested_in" id="dmIntent" value="Book a Demo">
+        <div class="f-grid">
+          <div class="f-field"><label for="dm-fname">First Name <span>*</span></label><input id="dm-fname" name="first_name" type="text" placeholder="Your first name" autocomplete="given-name" required></div>
+          <div class="f-field"><label for="dm-lname">Last Name</label><input id="dm-lname" name="last_name" type="text" placeholder="Your last name" autocomplete="family-name"></div>
+          <div class="f-field"><label for="dm-email">Work Email <span>*</span></label><input id="dm-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required></div>
+          <div class="f-field"><label for="dm-phone">Phone Number</label><input id="dm-phone" name="phone" type="tel" placeholder="Phone number" autocomplete="tel-national" aria-describedby="dm-phone-err"><p class="f-msg" id="dm-phone-err" hidden>Please enter a valid phone number for the selected country.</p></div>
+          <div class="f-field"><label for="dm-company">Company <span>*</span></label><input id="dm-company" name="company" type="text" placeholder="Company name" autocomplete="organization" required></div>
+          <div class="f-field">
+            <label for="dm-industry">Industry <span>*</span></label>
+            <select id="dm-industry" name="industry" required>
+              <option value="" selected>Select...</option>
+              <option>Stock Broking &amp; BFSI (incl. Insurance)</option>
+              <option>EV &amp; Automotive Sales</option>
+              <option>BPO &amp; Contact Centre</option>
+              <option>HR &amp; Recruitment</option>
+              <option>Real Estate</option>
+              <option>EdTech &amp; Admissions</option>
+              <option>Healthcare</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="f-field">
+            <label for="dm-team">Team Size</label>
+            <select id="dm-team" name="team_size">
+              <option value="" selected>Select...</option>
+              <option>1–10 agents</option>
+              <option>11–50 agents</option>
+              <option>51–200 agents</option>
+              <option>200+ agents</option>
+            </select>
+          </div>
+          <div class="f-field full"><label for="dm-msg">Message</label><textarea id="dm-msg" name="message" placeholder="Anything specific you'd like us to know?"></textarea></div>
+        </div>
+        <div class="f-error" id="dmError" role="alert">Something went wrong sending your request. Please try again, or call us at +91 8668654995.</div>
+        <button class="btn btn-primary" type="submit" style="margin-top:18px;width:100%;justify-content:center">Send →</button>
+      </form>
+    </div>
+    <div class="f-success" id="dmSuccess">
+      <div class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></div>
+      <h3 tabindex="-1">You're all set!</h3>
+      <p>Thank you — we'll reach out within 2 business hours to confirm your demo. In the meantime, feel free to call us directly.</p>
+      <a class="btn btn-navy" href="tel:+918668654995"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg> +91 8668654995</a>
+      <button class="btn btn-ghost" style="color:var(--slate);border-color:var(--line);margin-left:10px" data-close-modal>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
