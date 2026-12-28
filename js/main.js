@@ -172,7 +172,7 @@ howRows.forEach(d => d.querySelector('summary').addEventListener('click', e => {
 phoneMQ.addEventListener('change', setHowRows);
 setHowRows();
 
-/* ---------- Hero ticker ---------- */
+/* ---------- Hero banner: scrolls right to left, pauses on hover (motion is in styles.css) ---------- */
 const icon = name => `<svg class="ico" aria-hidden="true"><use href="#i-${name}"/></svg> `;
 const tickerItems = [
   icon("trending-up") + "<b>BFSI</b> — Stock Broking, Insurance & Compliance",
@@ -188,28 +188,10 @@ const tickerItems = [
   icon("chart-column") + "<b>Real-Time</b> CXO Dashboards",
   icon("lock") + "<b>Secure</b> Encrypted Storage"
 ];
-const ticker = document.getElementById('ticker');
-let ti = 0;
-function rotateTicker() {
-  ticker.innerHTML = tickerItems[ti];
-  ti = (ti + 1) % tickerItems.length;
-  if (animateCounts) ticker.animate(
-    [{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }],
-    { duration: 350, easing: 'ease-out' }
-  );
-}
-rotateTicker();
-const tickerBtn = document.getElementById('tickerBtn');
-let tickerTimer = null;
-function playTicker(play) {
-  clearInterval(tickerTimer);
-  tickerTimer = play ? setInterval(rotateTicker, 2600) : null;
-  document.documentElement.classList.toggle('still', !play); // also stops the hero background
-  tickerBtn.textContent = play ? 'Pause' : 'Play';
-  tickerBtn.setAttribute('aria-label', (play ? 'Pause' : 'Play') + ' highlights and background animation');
-}
-tickerBtn.addEventListener('click', () => playTicker(!tickerTimer));
-playTicker(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+// Two identical lists side by side: the strip slides by one list width, so the loop has no visible jump
+const tickerList = tickerItems.map(t => `<li>${t}</li>`).join('');
+document.getElementById('ticker').innerHTML =
+  `<div class="ticker-track"><ul>${tickerList}</ul><ul aria-hidden="true">${tickerList}</ul></div>`;
 
 /* ---------- Industry tabs (deep-linkable: #industries=ev etc.) ---------- */
 const tabList = document.querySelector('.tabs');

@@ -6,10 +6,17 @@ Static marketing site for **cplutoai.com**. No build step, no framework — depl
 
 ```
 site/
-├── index.html          # All page content (SEO-friendly, server-rendered markup)
+├── index.html          # Homepage (all content is in the HTML)
+├── industries/         # One page per industry, e.g. industries/stock-broking/index.html
+├── 404.html            # Shown for addresses that do not exist
+├── robots.txt          # Crawler rules and sitemap address
+├── sitemap.xml         # Pages for search engines
+├── llms.txt            # Short factual summary for AI tools (optional extra)
+├── .vercelignore       # Keeps theme-preview/ and this README off the live site
 ├── css/styles.css      # All styling (brand tokens at the top in :root)
 ├── js/main.js          # Nav, modal, tabs, counters, ticker, form handling
 ├── assets/logo.svg     # Logo mark (also used as favicon)
+├── assets/og-image.png # 1200x630 image for shared links
 └── README.md
 ```
 
@@ -27,8 +34,8 @@ site/
    Healthcare. Industry dropdowns in both forms match.
 4. **Deep-linkable industry tabs.** `index.html#industries=ev` opens the EV tab
    directly — useful for ad campaigns and outreach emails per vertical
-   (keys: `bfsi`, `ev`, `bpo`, `hr`, `re`, `ed`, `hc`). Footer industry links
-   switch tabs too. Tabs are keyboard-accessible (arrow keys).
+   (keys: `bfsi`, `ev`, `bpo`, `hr`, `re`, `ed`, `hc`). The Industries
+   menu and footer links open the full industry pages. Tabs are keyboard-accessible (arrow keys).
 5. **Capabilities aligned with current positioning:** "Compliance & SOP Checks"
    (generic, key SEBI-aligned checks — no IRDAI claims) and
    "Hidden Sales Opportunity Detection".
@@ -64,10 +71,32 @@ const FORM_ENDPOINT = "https://formsubmit.co/ajax/info@cplutoai.com";
 - **Hero ticker items:** `tickerItems` array in `js/main.js`.
 - **Phone / email:** search `8668654995` and `info@cplutoai.com` in `index.html`.
 
+## Search and AI visibility (SEO, AEO, GEO)
+
+- **Official address:** `https://cplutoai.com/` (no `www`). Use it in every canonical,
+  `og:url`, sitemap entry and structured data block.
+- **FAQ:** each question appears twice in a page: in the visible FAQ section and in the
+  `FAQPage` JSON-LD block in `<head>`. Change both together; the text must match.
+- **Structured data:** include only facts that are visible on the page. Do not add ratings,
+  prices or result percentages unless they are real and shown.
+- **Industry pages do not load `js/main.js`**, because it expects homepage elements.
+  Their menu and FAQ use native `<details>`.
+
+To add an industry page:
+
+1. Copy an existing folder in `industries/` and rename it.
+2. Replace all text, including title, description, canonical, `og:` tags, breadcrumb and
+   JSON-LD. Write content specific to that industry; do not swap only the industry name.
+3. Add any new icon to the sprite at the top of `<body>` (copy the `<symbol>` from `index.html`).
+4. Add the page to `sitemap.xml`, `llms.txt`, the Industries menus and footer on every page,
+   and `404.html`. Link it from its homepage tab.
+
 ## Pre-launch checklist
 
 - [ ] Activate FormSubmit (submit the form once, click the confirmation email)
       **or** swap `FORM_ENDPOINT` to your own endpoint.
-- [ ] Add your real OG share image: `<meta property="og:image" content="...">`.
-- [ ] Point `og:url` / canonical to the final domain.
+- [ ] Check that `https://cplutoai.com/sitemap.xml` and the industry pages open after deploy.
+- [ ] In Cloudflare, allow AI crawlers and turn off managed `robots.txt` (Security > Settings >
+      Bot traffic > AI Crawler and Agent access policies).
+- [ ] Submit the sitemap in Google Search Console and Bing Webmaster Tools.
 - [ ] Test both forms on mobile + desktop.

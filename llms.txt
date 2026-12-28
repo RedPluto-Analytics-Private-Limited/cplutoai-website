@@ -1,0 +1,38 @@
+# CPluto AI
+
+> CPluto AI is an AI-powered call quality auditing and conversation intelligence platform that helps sales, customer service, and compliance teams improve performance, ensure quality, and drive better business outcomes across India. It transcribes every call, checks it against your rules, and produces QA reports, compliance reports, agent scorecards and missed-revenue alerts.
+
+CPluto AI is a product by RedPluto Analytics Pvt. Ltd., Pune, India.
+
+## What it does
+
+- Transcribes calls in 15+ Indian and international languages, including Hindi, English, Tamil, Marathi and Bengali, and separates speakers
+- Checks calls against configurable QA parameters, scripts, SOPs and compliance checkpoints
+- Compares orders agreed on broker calls with executed trades
+- Flags compliance risks, customer emotion and missed sales opportunities
+- Produces QA reports, agent scorecards, coaching recommendations and leadership dashboards
+
+## Call sources
+
+Telephony systems, VoIP platforms, CRM-integrated dialers and uploaded audio files.
+
+## Industries
+
+Stock broking and BFSI, EV and automotive sales, BPO and contact centres, HR and recruitment, real estate, EdTech and admissions, healthcare.
+
+## Pages
+
+- [Homepage](https://cplutoai.com/)
+- [Call Audit Software for Stock Brokers](https://cplutoai.com/industries/stock-broking/): CPluto AI checks every broker-client call, compares the order agreed on the call with the executed trade, and flags compliance risks for your team to review.
+- [Sales Call Audit for EV & Car Dealerships](https://cplutoai.com/industries/ev-automotive/): CPluto AI reviews every dealership sales call, shows where a test ride, booking or callback was missed, and ranks the customers worth calling back.
+- [Automated Call QA for BPO & Contact Centres](https://cplutoai.com/industries/bpo-contact-centre/): CPluto AI scores every contact centre call against your QA form, flags compliance risks and customer frustration, and gives each agent specific feedback.
+- [Recruitment Call Audit & Screening QA](https://cplutoai.com/industries/hr-recruitment/): CPluto AI reviews every recruiter-candidate call, checks the conversation against the job requirements, and shows how interested the candidate sounded.
+- [Sales Call Audit for Real Estate Teams](https://cplutoai.com/industries/real-estate/): CPluto AI reviews every call with a property buyer, picks up budget, location and urgency cues, and flags site visits and follow-ups your team missed.
+- [Admissions Call Audit for EdTech Teams](https://cplutoai.com/industries/edtech-admissions/): CPluto AI reviews every counselling call, flags risky promises about fees, placements or outcomes, and shows which students and parents need a follow-up.
+- [Patient Call Audit for Healthcare Teams](https://cplutoai.com/industries/healthcare/): CPluto AI reviews appointment and enquiry calls, highlights concerns that may need quick attention, and shows how service differs between branches.
+
+## Contact
+
+- Email: info@cplutoai.com
+- Phone: +91 8668654995, +91 9663229496
+- Trial: a proof of concept on 500 of your own calls, or a 30-minute demo
